@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MateAI - Belajar Matematika & Eksplorasi AI</title>
+    <link rel="icon" href="Logo Kelompok.png">
+    <!-- Hubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="mat.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon Mewah -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Efek Cahaya Latar Belakang (Ambient Glow) -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Header & Navbar -->
+    <header class="header-utama" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo">
+                <img id="gml" src="Logo Kelompok.png" alt="Logo MateAI" class="logo-img" onerror="this.src='https://via.placeholder.com/45/fbbf24/0f172a?text=M'">
+                <div class="brand-text">
+                    <h2 class="brand-title">MATE<span>AI</span></h2>
+                    <p class="brand-subtitle">Platform Belajar Matematika & AI</p>
+                </div>
+            </a>
+
+            <!-- Tombol Hamburger untuk Mobile -->
+            <button class="hamburger" id="hamburger-btn" aria-label="Buka Menu">
+                <span class="garis"></span>
+                <span class="garis"></span>
+                <span class="garis"></span>
+            </button>
+
+            <!-- Menu Navigasi -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="matematika.html" class="aktif">Matematika</a></li>
+                    <li><a href="ai guru.html">Daftar Ai</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="hero-content reveal">
+                <div class="badge-pill">
+                    <i class="fa-solid fa-sparkles"></i> Pembelajaran Matematika Era AI
+                </div>
+                <h1 class="hero-title">Rumus, Latihan, & Pembahasan <span>Lengkap.</span></h1>
+                <p class="hero-desc">
+                    Belajar konsep inti, kuasai contoh soal, dan uji pemahaman lewat simulasi interaktif. 
+                    Dirancang khusus untuk menaklukkan Ulangan Harian, PTS/UTS, hingga PAS/ATS.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn-secondary" href="#materi-section">
+                        Lihat Materi
+                    </a>
+                </div>
+
+                <!-- Statistik Singkat -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>Banyak</h3>
+                        <p>Rumus & Konsep</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>Kelas 10 & 11</h3>
+                        <p>Kurikulum Terupdate</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>AI Tutor</h3>
+                        <p>Bantuan Belajar 24/7</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kartu Visual Kanan -->
+            <div class="hero-cards reveal">
+                <div class="feature-card tilt-card">
+                    <div class="card-badge">Fundamental</div>
+                    <h3>Belajar Konsep, Bukan Hafalan</h3>
+                    <p>Pahami alasan logis di balik setiap rumus beserta penerapannya di dunia nyata.</p>
+                    <div class="card-img-wrapper">
+                        <img src="Fonts math _ arte matematica.jpg" alt="Konsep Matematika" onerror="this.src='https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                </div>
+
+                <div class="feature-card tilt-card">
+                    <div class="card-badge">Ujian & Latihan</div>
+                    <h3>Siap Tugas & Ulangan</h3>
+                    <p>Kumpulan trik pengerjaan cepat dan bank soal terstruktur untuk nilai maksimal.</p>
+                    <div class="card-img-wrapper">
+                        <img src="How constant are the constants of nature_.jpg" alt="Konstanta Alam" onerror="this.src='https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: APA SAJA YANG DIPELAJARI -->
+        <section class="curriculum-section" id="materi-section">
+            <div class="section-header reveal">
+                <span class="section-tag">Kurikulum & Fitur</span>
+                <h2>Apa Saja Yang Dipelajari?</h2>
+                <p>Materi Matematika Semester 2 untuk Kelas 10 dan 11 yang disusun secara sistematis dan mudah dipahami.</p>
+            </div>
+
+            <!-- Filter Tab Interaktif (JS) -->
+            <div class="filter-tabs reveal">
+                <button class="tab-btn active" data-filter="all">Semua Fitur</button>
+                <button class="tab-btn" data-filter="teori">Konsep & Rumus</button>
+                <button class="tab-btn" data-filter="praktik">Latihan & Variabel</button>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card reveal" data-category="teori">
+                    <div class="bento-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Pembahasan Materi Lengkap</h3>
+                    <p>Penjelasan mendalam dari dasar hingga tingkat lanjut untuk setiap bab Semester 2 Kelas 10 & 11.</p>
+                </div>
+
+                <div class="bento-card reveal" data-category="teori">
+                    <div class="bento-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+                    <h3>Pembahasan Rumus Lengkap</h3>
+                    <p>Penurunan rumus langkah demi langkah agar kamu tidak mudah lupa saat mengerjakan ujian.</p>
+                </div>
+
+                <div class="bento-card reveal" data-category="teori">
+                    <div class="bento-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Pembahasan Rumus Cepat</h3>
+                    <p>Metode praktis dan trik cerdas untuk menyelesaikan soal pilihan ganda dalam hitungan detik.</p>
+                </div>
+
+                <div class="bento-card reveal" data-category="praktik">
+                    <div class="bento-icon"><i class="fa-solid fa-pen-to-square"></i></div>
+                    <h3>Latihan Soal Lengkap</h3>
+                    <p>Beragam variasi soal mulai dari level mudah, sedang, hingga HOTS lengkap dengan kunci jawaban.</p>
+                </div>
+
+                <div class="bento-card reveal span-two" data-category="praktik">
+                    <div class="bento-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Pemahaman Fungsi & Variabel Lengkap</h3>
+                    <p>Visualisasi hubungan antar variabel, grafik fungsi, dan penerapannya dalam pemodelan matematika modern bersama asisten AI.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER MEWAH -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>MATE<span>AI</span></h3>
+                <p>Membangun generasi cerdas matematika dengan dukungan kecerdasan buatan.</p>
+            </div>
+            <div class="footer-links">
+                <a >Beranda</a>
+                <a >Kelas 10</a>
+                <a >Kelas 11</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MateAI. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="matematika.js"></script>
+</body>
+</html>

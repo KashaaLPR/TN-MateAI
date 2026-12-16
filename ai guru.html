@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Website MateAI - Daftar AI</title>
+    <link rel="icon" href="Logo Kelompok.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ai.css">
+    <script src="ai.js" defer></script>
+</head>
+<body class="bdguru">
+    <header class="header-utama" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo" aria-label="MateAI - Beranda">
+                <img id="gml" src="Logo Kelompok.png" alt="Logo MateAI" class="logo-img"
+                     onerror="this.onerror=null; this.src='https://placehold.co/90x90/fbbf24/0f172a?text=M';">
+                <div class="brand-text">
+                    <h2 class="brand-title">MATE<span>AI</span></h2>
+                    <p class="brand-subtitle">Platform Belajar Matematika &amp; AI</p>
+                </div>
+            </a>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" type="button"
+                        aria-label="Aktifkan mode terang" title="Ganti tema">
+                    <span class="theme-icon" aria-hidden="true">☀️</span>
+                    <span class="theme-label">Terang</span>
+                </button>
+
+                <button class="hamburger" id="hamburger-btn" type="button"
+                        aria-label="Buka menu navigasi" aria-controls="nav-menu"
+                        aria-expanded="false">
+                    <span class="garis"></span>
+                    <span class="garis"></span>
+                    <span class="garis"></span>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="matematika.html">Matematika</a></li>
+                    <li><a href="ai guru.html" class="aktif" aria-current="page">Daftar AI</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <section class="hero-section">
+            <span class="hero-badge">Direktori Teknologi Pendidikan</span>
+            <h1>Eksplorasi AI Spesialis untuk Membantu Tugas Mengajar</h1>
+            <p class="hero-subtitle">
+                Kumpulan alat kecerdasan buatan (AI) pilihan dengan keahlian khusus—mulai dari pembuatan soal otomatis,
+                penyusunan modul ajar, hingga media presentasi interaktif. Lengkap dengan
+                <strong>Prompt Template</strong> siap pakai.
+            </p>
+            <p class="hero-note">
+                <span class="hero-note-label">CATATAN</span>
+                Di bawah ini contoh kecil fitur AI website <strong>MATEAI</strong>.
+            </p>
+        </section>
+
+        <section class="control-section" aria-label="Pencarian dan kategori AI">
+            <div class="search-box">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input type="search" id="searchInput"
+                       placeholder="Cari nama AI, fungsi (misal: RPP, kuis, slide)..."
+                       aria-label="Cari alat AI">
+            </div>
+
+            <div class="category-container" aria-label="Filter kategori">
+                <button class="cardguru active-card" type="button" data-category="Semua" aria-pressed="true">Semua AI</button>
+                <button class="cardguru" type="button" data-category="Soal" aria-pressed="false">Soal</button>
+                <button class="cardguru" type="button" data-category="Materi" aria-pressed="false">Materi</button>
+                <button class="cardguru" type="button" data-category="Presentasi" aria-pressed="false">Presentasi</button>
+            </div>
+        </section>
+
+        <section id="aiContainer" class="ai-grid" aria-live="polite" aria-label="Daftar alat AI"></section>
+    </main>
+
+    <div id="promptModal" class="modal-overlay" role="dialog" aria-modal="true"
+         aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Prompt Template</h3>
+                <button id="closeModal" class="close-btn" type="button" aria-label="Tutup dialog">&times;</button>
+            </div>
+            <p class="modal-desc">Salin template perintah (prompt) di bawah ini dan tempelkan ke dalam AI pilihan Anda:</p>
+            <div class="prompt-box">
+                <pre id="modalPromptText"></pre>
+            </div>
+            <div class="modal-footer">
+                <a id="modalVisitLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline">Kunjungi Website AI ↗</a>
+                <button id="copyPromptBtn" type="button" class="btn-primary">Salin Prompt</button>
+            </div>
+            <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+    </div>
+
+    <footer class="ftguru">
+        <p>&copy; 2026 Website MateAI. Dikembangkan oleh
+            <a href="https://www.instagram.com/kashaa.pa?fqnt=YXY1eXFzdzhodTBj" target="_blank" rel="noopener noreferrer">@lisankashaa</a>
+        </p>
+    </footer>
+</body>
+</html>

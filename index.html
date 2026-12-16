@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>MateAI - Belajar Matematika & Eksplorasi AI</title>
+    <link rel="icon" href="Logo Kelompok.png">
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono untuk Kode -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Hubungkan file CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar Utama -->
+    <header class="header-utama">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo">
+                <img id="gml" src="Logo Kelompok.png" alt="Logo MateAI" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';">
+                <div id="logo-fallback" class="logo-icon-fallback" style="display: none;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h2 class="brand-title">MATE<span>AI</span></h2>
+                    <p class="brand-subtitle">Platform Belajar Matematika & AI</p>
+                </div>
+            </a>
+
+            <!-- Toggle Hamburger Menu Mobile -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
+            <label for="menu-toggle" class="hamburger" aria-label="Buka Menu Navigasi">
+                <span class="garis"></span>
+                <span class="garis"></span>
+                <span class="garis"></span>
+            </label>
+
+            <!-- Menu Navigasi -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="aktif">Beranda</a></li>
+                    <li class="dropdown">
+                        <a href="matematika.html">Matematika</a>
+                    </li>
+                    <li><a href="ai guru.html">Daftar AI</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <span class="hero-badge">🚀 Platform Pembelajaran Masa Depan</span>
+                    <h1>Kuasai Matematika & Manfaatkan AI dengan Mudah</h1>
+                    <p>Platform edukasi modern yang memadukan konsep matematika interaktif serta daftar rekomendasi AI terbaik lengkap dengan contoh prompt siap pakai untuk meningkatkan produktivitas Anda.</p>
+                    <div class="hero-buttons">
+                        <a href="#keunggulan" class="tombol tombol-ghost">Kenapa MateAI? ↓</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-highlight">
+                <div class="highlight-price">
+                    <span class="price-label">AKSES TERJANGKAU</span>
+                    <h2>Hanya <span>5K</span></h2>
+                    <p>Satu langkah kecil untuk pengalaman belajar yang lebih besar.</p>
+                </div>
+
+                <div class="highlight-divider"></div>
+
+                <div class="highlight-benefits">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">📐</span>
+                        <span>Pengalaman belajar matematika interaktif</span>
+                    </div>
+
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🤖</span>
+                        <span>Daftar rekomendasi dan bantuan AI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+<!-- Section Tawaran MateAI -->
+<section id="tawaran">
+    <div class="container tawaran-container">
+
+        <div class="tawaran-header">
+            <span class="tawaran-tag">APA YANG KAMI TAWARKAN?</span>
+
+            <h2>
+                Satu Platform untuk
+                <span>Belajar dan Berkembang</span>
+            </h2>
+
+            <p class="tawaran-deskripsi">
+                MateAI hadir sebagai platform pembelajaran yang menggabungkan
+                pemahaman matematika berbasis konsep nyata dengan eksplorasi
+                teknologi Artificial Intelligence (AI).
+            </p>
+        </div>
+
+        <div class="tawaran-grid">
+
+            <!-- Kartu Matematika -->
+            <article class="tawaran-card">
+                <div class="tawaran-icon">📐</div>
+
+                <h3>Belajar Matematika</h3>
+
+                <p>
+                    Banyak siswa mengalami kesulitan memahami matematika
+                    karena hanya mengenal rumus tanpa mengetahui gambaran
+                    dan alasan di balik penggunaannya.
+                </p>
+
+                <p>
+                    Melalui MateAI, materi matematika disajikan dengan
+                    penjelasan konsep, ilustrasi, serta penerapan dalam
+                    kehidupan nyata agar pembelajaran lebih mudah dipahami.
+                </p>
+
+                <a href="matematika.html" class="tawaran-link">
+                    Pelajari Matematika <span>→</span>
+                </a>
+            </article>
+
+            <!-- Kartu AI -->
+            <article class="tawaran-card">
+                <div class="tawaran-icon">🤖</div>
+
+                <h3>Eksplorasi Teknologi AI</h3>
+
+                <p>
+                    Perkembangan teknologi AI membuka banyak peluang
+                    untuk membantu manusia belajar, bekerja, dan
+                    menyelesaikan berbagai permasalahan.
+                </p>
+
+                <p>
+                    Kami menyediakan daftar rekomendasi AI beserta
+                    penjelasan dan contoh prompt yang dapat membantu
+                    Anda mengenal serta memanfaatkan teknologi AI.
+                </p>
+
+                <a href="ai guru.html" class="tawaran-link">
+                    Jelajahi Daftar AI <span>→</span>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+        <!-- Section Keunggulan / Alasan -->
+        <section id="keunggulan" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Eksklusif & Terarah</span>
+                    <h2>Kenapa Perlu Menggunakan Website Ini?</h2>
+                    <p>Dirancang khusus untuk mendampingi proses belajar siswa agar lebih bermakna dan relevan.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">🏫</div>
+                        <h3>Khusus Pelajar SMA & SMK Negeri Klaten</h3>
+                        <p>Website ini khusus dikembangkan untuk menunjang kebutuhan belajar pelajar SMKN Klaten.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h3>Materi Langsung dari Guru</h3>
+                        <p>Inti materi diberikan dan dikurasi langsung oleh Bapak/Ibu guru SMKN 2 Klaten sehingga terjamin akurasinya.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🧠</div>
+                        <h3>Melatih Berpikir Kritis</h3>
+                        <p>Web ini bertujuan mengajak Anda berpikir kritis dan analitis dalam setiap pembelajaran matematika.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3>Paham Konsep, Bukan Hafalan</h3>
+                        <p>Bukan sekadar menghafal rumus, melainkan memahami alur logika di balik terbentuknya rumus tersebut.</p>
+                    </article>
+
+                    <article class="feature-card feature-card-wide">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Penerapan di Kehidupan Nyata</h3>
+                        <p>Membantu Anda mengetahui fungsi nyata dari setiap rumus matematika dalam menyelesaikan masalah sehari-hari maupun dunia kerja.</p>
+                    </article>
+                </div>
+                <div class="desktop-notice">
+                    <div class="desktop-notice-icon">💻</div>
+
+                    <div class="desktop-notice-content">
+                        <h3>Ingin Pengalaman yang Lebih Maksimal?</h3>
+                        <p>
+                            Cobalah membuka MateAI melalui perangkat desktop atau laptop
+                            untuk menikmati tampilan yang lebih luas, nyaman, dan berbagai
+                            fitur dengan pengalaman terbaik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Sederhana -->
+    <footer class="footer-utama">
+        <div class="container footer-container">
+            <p>&copy; 2026 <strong>MateAI</strong> — SMKN 2 Klaten. Dibuat untuk masa depan pendidikan.</p>
+        </div>
+    </footer>
+
+    <!-- Hubungkan File JavaScript Anda -->
+    <script src="script.js"></script>
+</body>
+</html>
